@@ -19,6 +19,12 @@ Codex 与 Claude Code 共用 9 项工作流程。用户可以先在独立演示�
 
 ## Release notes
 
+### 1.0.0
+
+- First stable release with nine shared research workflows, bilingual guides and separate starter and demo vaults.
+- The test environment now includes plotting dependencies. Desktop plugin version 0.5.1 is unchanged.
+- Automated Windows checks passed on the release baseline. End-to-end desktop and cross-platform feedback is welcome.
+
 ### 1.0.0-rc.3
 
 - Documented the original public template and added bilingual migration guidance.

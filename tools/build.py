@@ -7,7 +7,7 @@ DIST=SRC/'plugins/dist'
 out=SRC/'build'
 out.mkdir(exist_ok=True)
 M=runpy.run_path(str(V/'wiki.py'))
-ver='1.0.0-rc.3'
+ver='1.0.0'
 def sha(b):return hashlib.sha256(b).hexdigest()
 def save(name,files):
     with zipfile.ZipFile(out/('My-LLM-Wiki-'+name+'.zip'),'w',zipfile.ZIP_DEFLATED,compresslevel=7) as z:

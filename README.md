@@ -8,13 +8,15 @@
 
 # My LLM Wiki
 
+[Website](https://zch673099-crypto.github.io/My-LLM-Wiki/) · [Download v1.0.0](https://github.com/zch673099-crypto/My-LLM-Wiki/releases/tag/v1.0.0)
+
 A local Obsidian workspace for reading papers, connecting evidence and reviewing manuscripts. Work with ordinary files. Add Codex or Claude Code when you choose.
 
 ![Find · Read · Connect · Verify · Write](docs/assets/research.png)
 
 <a id="start"></a>
 
-## Try the release candidate
+## Get started with 1.0.0
 
 Choose the **AI-Demo** release to explore a worked example, or **Starter** for your own work. Extract Site and open index.html to choose a vault. Source users can [build the packages](CONTRIBUTING.md).
 
@@ -22,7 +24,7 @@ Choose the **AI-Demo** release to explore a worked example, or **Starter** for y
 2. In desktop Obsidian open the folder containing START.md. Read the start page, inspect and enable My LLM Wiki Literature Tracker in Community plugins.
 3. From the command palette select Open research desk. Choose a language and optionally save research interests. No Python, model or API key is required for exploring.
 
-> RC3 targets desktop Obsidian. Windows scripts and simulated plugin views have been exercised. Native client and other operating systems still need acceptance tests. Advanced workflows include Chinese controls.
+> 1.0.0 targets desktop Obsidian. Windows scripts and simulated plugin views have been exercised. Native client and other operating systems still need acceptance tests. Advanced workflows include Chinese controls.
 
 ![Research desk](docs/assets/home.png)
 

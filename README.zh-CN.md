@@ -8,13 +8,15 @@
 
 # My LLM Wiki
 
+[中文官网](https://zch673099-crypto.github.io/My-LLM-Wiki/zh.html) · [下载正式版](https://github.com/zch673099-crypto/My-LLM-Wiki/releases/tag/v1.0.0)
+
 从文献阅读、知识积累到论文批注，工作都留在一个本地 Obsidian 库中。可按需接入 Codex 或 Claude Code。
 
 ![Find · Read · Connect · Verify · Write](docs/assets/research.png)
 
 <a id="start"></a>
 
-## 体验候选版
+## 开始使用 1.0.0
 
 先用 **AI-Demo** 探索完整练习，再用 **Starter** 保存自己的研究。解压 Site 后打开 zh.html，从「选择你的起点」下载。拿到源码也可[自行构建](CONTRIBUTING.md)。
 
@@ -22,7 +24,7 @@
 2. 用桌面版 Obsidian 打开包含 START.md 的文件夹。先阅读引导，检查并启用随附的社区插件 My LLM Wiki Literature Tracker。
 3. 在命令面板选择「科研工作台」，选择语言，按需保存研究兴趣。体验演示无需配置 Python、模型或密钥。
 
-> RC3 面向桌面 Obsidian。已测试 Windows 脚本与模拟插件视图，原生客户端和其他操作系统仍需验收。部分高级功能使用中文界面。
+> 1.0.0 面向桌面 Obsidian。已测试 Windows 脚本与模拟插件视图，原生客户端和其他操作系统仍需验收。部分高级功能使用中文界面。
 
 ![Research desk](docs/assets/home-zh.png)
 

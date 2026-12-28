@@ -38,7 +38,7 @@ Open both release vaults separately in desktop Obsidian. Check that the demo res
 
 上面的命令从独立源码目录构建六个压缩包。源码、演示和个人工作库应分开维护。贡献时只提交合成用例，逐项审阅变动并更新对应的 SHA-256 清单。发布前需用真实桌面客户端进行批注恢复、导出和升级验收。
 
-## RC3
+## 1.0.0
 
 Edit tools/cases.json and run python tools/skills_docs.py for both languages. Audit all generated files. Update the example digest for changed examples only. Run the full release from a clean checkout. Unzip Site for offline use or hosting. Opening docs directly only previews the UI, without packaged downloads.
 
