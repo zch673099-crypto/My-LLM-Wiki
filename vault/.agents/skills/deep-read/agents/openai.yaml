@@ -1,0 +1,6 @@
+interface:
+  display_name: "Deep Read"
+  short_description: "按大章确认门推进论文精读、问题回查与证据综合写回计划"
+  default_prompt: "Use $deep-read to guide me through this paper one major chapter at a time."
+policy:
+  allow_implicit_invocation: true

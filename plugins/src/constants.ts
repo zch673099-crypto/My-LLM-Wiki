@@ -1,0 +1,13 @@
+export const PLUGIN_NAME = "My LLM Wiki Literature Tracker";
+export const VIEW_TYPE = "mlwlt-dashboard-view";
+export const RECORDS_DIR = "_meta/literature_records";
+export const DASHBOARD_PATH = "_meta/literature_dashboard.md";
+export const SCHEMA_PATH = "_meta/literature_record_schema.yml";
+export const EVENTS_PATH = "_meta/reading_events.jsonl";
+export const WORKSPACE_VIEW = "mlwlt-workspace-view";
+export const INDEX_PATH = "_meta/literature_index.json";
+export const STATE_DIR = "_meta/reading_state";
+export const MANUSCRIPTS = "07_Writing/Manuscripts";
+export const REGISTRY = "30_Projects/Registry";
+export const PAGE_SIZE = 30;
+export const HOVER = "mlwlt-local-note";

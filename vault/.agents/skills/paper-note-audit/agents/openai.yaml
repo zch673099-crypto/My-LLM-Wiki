@@ -1,0 +1,6 @@
+interface:
+  display_name: "Paper Note Audit"
+  short_description: "回查原始语言权威文本，逐项审计阅读笔记理解与证据边界"
+  default_prompt: "Use $paper-note-audit to audit my Reading Note against the authoritative paper text."
+policy:
+  allow_implicit_invocation: true

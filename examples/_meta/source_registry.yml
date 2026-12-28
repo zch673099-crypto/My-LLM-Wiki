@@ -1,0 +1,131 @@
+schema_version: 1
+sources:
+  demo_01:
+    authors:
+    - Vaswani et al.
+    source_group:
+    - AI
+    source_type: paper
+    title: Attention Is All You Need
+    url: https://arxiv.org/abs/1706.03762
+    year: 2017
+  demo_02:
+    authors:
+    - Devlin et al.
+    source_group:
+    - AI
+    source_type: paper
+    title: 'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'
+    url: https://arxiv.org/abs/1810.04805
+    year: 2018
+  demo_03:
+    authors:
+    - Brown et al.
+    source_group:
+    - AI
+    source_type: paper
+    title: Language Models are Few-Shot Learners
+    url: https://arxiv.org/abs/2005.14165
+    year: 2020
+  demo_04:
+    authors:
+    - Lewis et al.
+    source_group:
+    - AI
+    source_type: paper
+    title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+    url: https://arxiv.org/abs/2005.11401
+    year: 2020
+  demo_05:
+    authors:
+    - Yao et al.
+    source_group:
+    - AI
+    source_type: paper
+    title: 'ReAct: Synergizing Reasoning and Acting in Language Models'
+    url: https://arxiv.org/abs/2210.03629
+    year: 2022
+  demo_06:
+    authors:
+    - Wei et al.
+    source_group:
+    - AI
+    source_type: paper
+    title: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
+    url: https://arxiv.org/abs/2201.11903
+    year: 2022
+  demo_07:
+    authors:
+    - Shinn et al.
+    source_group:
+    - AI
+    source_type: paper
+    title: 'Reflexion: Language Agents with Verbal Reinforcement Learning'
+    url: https://arxiv.org/abs/2303.11366
+    year: 2023
+  demo_08:
+    authors:
+    - Schick et al.
+    source_group:
+    - AI
+    source_type: paper
+    title: 'Toolformer: Language Models Can Teach Themselves to Use Tools'
+    url: https://arxiv.org/abs/2302.04761
+    year: 2023
+  demo_09:
+    authors:
+    - Wang et al.
+    source_group:
+    - AI
+    source_type: paper
+    title: A Survey on Large Language Model based Autonomous Agents
+    url: https://arxiv.org/abs/2308.11432
+    year: 2023
+  demo_10:
+    authors:
+    - Park et al.
+    source_group:
+    - AI
+    source_type: paper
+    title: 'Generative Agents: Interactive Simulacra of Human Behavior'
+    url: https://arxiv.org/abs/2304.03442
+    year: 2023
+  demo_11:
+    authors:
+    - Asai et al.
+    source_group:
+    - AI
+    source_type: paper
+    title: 'Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection'
+    url: https://arxiv.org/abs/2310.11511
+    year: 2023
+  demo_12:
+    authors:
+    - Liang et al.
+    source_group: &id001
+    - AI
+    source_type: paper
+    title: Holistic Evaluation of Language Models
+    url: https://arxiv.org/abs/2211.09110
+    year: 2022
+  demo_lesson1:
+    authors:
+    - My LLM Wiki
+    source_group: *id001
+    source_type: paper
+    title: Lab · Retrieval
+    year: 2026
+  demo_lesson2:
+    authors:
+    - My LLM Wiki
+    source_group: *id001
+    source_type: paper
+    title: Lab · Agent
+    year: 2026
+  demo_lesson3:
+    authors:
+    - My LLM Wiki
+    source_group: *id001
+    source_type: paper
+    title: Lab · Evaluation
+    year: 2026

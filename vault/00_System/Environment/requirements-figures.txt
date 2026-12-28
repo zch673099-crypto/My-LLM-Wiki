@@ -1,0 +1,7 @@
+# Optional. Local test baseline, not an instruction to install.
+# Additional opt-in renderer only: matplotlib>=3.9 (tested with 3.9.4 and NumPy 1.26.4).
+numpy==2.2.6
+openpyxl==3.1.5
+PyMuPDF==1.27.2.3
+Pillow==12.3.0
+matplotlib>=3.9,<4

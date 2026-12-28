@@ -1,0 +1,17 @@
+/.obsidian/
+/.claude/tmp/
+.ai-lock*
+.ai-working.md
+*.local.json
+.env*
+__pycache__/
+*.pyc
+.venv/
+*.key
+/03_Raw_Sources/
+/07_Writing/Manuscripts/**/reviews/改稿/
+/07_Writing/Manuscripts/**/local_sources.json
+/.wiki-backup/
+/07_Writing/Manuscripts/*/.dialogue/
+/08_AI_Conversations/
+/.wiki-updating

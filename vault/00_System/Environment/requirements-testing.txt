@@ -1,0 +1,4 @@
+# In-repo tests: no external project or OCR backend required
+-r requirements-core.txt
+pytest==8.3.4
+PyMuPDF==1.27.2.3

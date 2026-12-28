@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wiki Lint"
+  short_description: "只读执行十项 Wiki 结构、证据、链接与双代理文档健康检查"
+  default_prompt: "Use $wiki-lint to run the report-only 10-pass Wiki health check."
+policy:
+  allow_implicit_invocation: true

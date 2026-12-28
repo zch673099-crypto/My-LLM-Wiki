@@ -1,0 +1,6 @@
+interface:
+  display_name: "Paper Ingest"
+  short_description: "经用户确认将论文证据沉淀到 Wiki，并同步索引与追踪记录"
+  default_prompt: "Use $paper-ingest to prepare a user-confirmed Wiki ingestion plan for this paper."
+policy:
+  allow_implicit_invocation: true

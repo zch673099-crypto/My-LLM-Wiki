@@ -1,0 +1,135 @@
+# Literature Record Schema v1
+# Shared by: reading_manager.py / Obsidian Plugin / Claude Code Skills
+
+schema_version: 1
+
+enums:
+  raw_status: [unknown, present, missing, external]
+  registry_status: [linked, missing, provisional]
+
+  conversion_status: [not_started, converted, checked, failed]
+  conversion_quality: [unchecked, A, B, C, D]
+
+  translation_status: [not_started, draft, checked, revised]
+
+  reading_status: [unread, abstract, skimmed, methods, full]
+  workflow_mode: [standalone_paper, manuscript_subordinate, retain_only]
+  deep_read_status: [not_started, in_progress, completed, needs_revision]
+  reading_note_status: [missing, present, revised]
+  audit_status: [not_started, pending, completed, needs_revision]
+  source_note_status: [missing, draft, completed]
+  wiki_status: [not_ingested, candidate, partially_ingested, ingested]
+
+  priority: [none, low, medium, high]
+  metadata_status: [verified, partial, inferred]
+
+required_fields:
+  - type
+  - record_schema_version
+  - source_id
+  - title
+  - source_type
+  - registry_status
+  - metadata_status
+  - raw_status
+  - conversion_status
+  - conversion_quality
+  - translation_status
+  - reading_status
+  - reading_note_status
+  - deep_read_status
+  - audit_status
+  - source_note_status
+  - wiki_status
+  - priority
+  - wiki_pages
+  - last_updated
+
+field_types:
+  type: string
+  record_schema_version: integer
+  source_id: string
+  title: string
+  authors: list
+  year: integer_or_null
+  source_type: string
+  added_date: date_or_null
+  priority: enum
+
+  registry_ref: string_or_null
+  registry_status: enum
+  metadata_status: enum
+  provisional_id_basis: string_or_null
+
+  raw_status: enum
+  raw_file: path_or_null
+
+  conversion_status: enum
+  conversion_quality: enum
+  converted_file: path_or_null
+  converted_date: date_or_null
+
+  translation_status: enum
+  translation_file: path_or_null
+  translation_date: date_or_null
+
+  reading_status: enum
+  reading_note_status: enum
+  reading_note: path_or_null
+  reading_note_date: date_or_null
+
+  # Optional in v1. Never infer the reader's decision from template existence.
+  workflow_mode: enum
+  note_ready_confirmed: boolean
+  original_only_confirmed: boolean
+
+  deep_read_status: enum
+  deep_read_date: date_or_null
+
+  audit_status: enum
+  audit_report: path_or_null
+  audit_date: date_or_null
+
+  source_note_status: enum
+  source_note: path_or_null
+  source_note_date: date_or_null
+
+  wiki_status: enum
+  wiki_pages: list
+  wiki_ingested_date: date_or_null
+
+  next_action: string_or_null
+  last_updated: datetime
+
+path_rules:
+  - "All paths are Vault-relative, using forward slash /"
+  - "No Windows absolute paths (D:\\...)"
+  - "No [[wikilink]] formatting in record frontmatter"
+  - "Non-existent paths use null"
+  - "wiki_pages is always a list"
+
+date_rules:
+  - "ISO 8601 with timezone: 2026-07-15T10:00:00+08:00"
+  - "Date-only variant accepted: 2026-07-15"
+  - "Unknown dates use null (not empty string)"
+
+invariants:
+  - if: raw_status == present
+    require: [raw_file]
+  - if: conversion_status in [converted, checked]
+    require: [converted_file]
+  - if: conversion_status == checked
+    require: [conversion_quality != unchecked]
+  - if: translation_status in [draft, checked, revised]
+    require: [translation_file, translation_date]
+  - if: reading_note_status in [present, revised]
+    require: [reading_note]
+  - if: audit_status in [completed, needs_revision]
+    require: [audit_date]
+  - if: source_note_status in [draft, completed]
+    require: [source_note]
+  - if: wiki_status in [partially_ingested, ingested]
+    require: [wiki_pages_not_empty]
+
+provisional_id_rule: "prov_<sha256[:12]> from raw PDF or converted MD hash"
+example_exclusion: "Files starting with _ OR example_only: true are excluded from scanning"

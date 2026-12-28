@@ -1,0 +1,12 @@
+# Shared dispatch. Paths relative to this directory, not to an AI client.
+version: 1
+workflows:
+  daily-papers: {protocol: daily_papers.md, gate: report}
+  deep-read: {protocol: deep_read_protocol.md, gate: chapter}
+  paper-ingest: {protocol: unified_paper_workflow.md, gate: plan}
+  paper-note-audit: {protocol: paper_note_audit.md, gate: audit}
+  translate-paper: {protocol: translation.md, gate: publish}
+  literature-routing: {protocol: candidate_literature.md, gate: route}
+  manuscript-authoring: {protocol: manuscript_workbench/core_boundaries.md, gate: manuscript}
+  wiki-maintenance: {protocol: wiki_maintenance.md, gate: report}
+  wiki-lint: {protocol: wiki_lint.md, gate: report}

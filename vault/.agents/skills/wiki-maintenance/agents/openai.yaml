@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wiki Maintenance"
+  short_description: "编排 Wiki、文献记录、清单与双代理 Skill 的维护检查"
+  default_prompt: "Use $wiki-maintenance to produce a report-only knowledge-base maintenance review."
+policy:
+  allow_implicit_invocation: true

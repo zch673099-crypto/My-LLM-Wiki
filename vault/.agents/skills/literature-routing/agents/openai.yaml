@@ -1,0 +1,7 @@
+interface:
+  display_name: "Literature Routing"
+  short_description: "Route manuscript literature lines and paper handoffs"
+  default_prompt: "Use $literature-routing to inspect the active manuscript reading route and delegate the next eligible paper."
+
+policy:
+  allow_implicit_invocation: true

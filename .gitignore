@@ -1,0 +1,14 @@
+node_modules/
+plugins/dist/
+__pycache__/
+.pytest_cache/
+.claude/tmp/
+build/
+.env*
+*.local.json
+docs/downloads/
+venv/
+.venv/
+*.pyc
+*.key
+*.pem

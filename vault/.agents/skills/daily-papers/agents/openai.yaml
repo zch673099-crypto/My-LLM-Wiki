@@ -1,0 +1,6 @@
+interface:
+  display_name: "Daily Papers"
+  short_description: "扫描当前 Wiki 兴趣画像，动态核验并排序近期论文推荐"
+  default_prompt: "Use $daily-papers to generate today's read-only paper recommendations from my current Wiki interests."
+policy:
+  allow_implicit_invocation: true

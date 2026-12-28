@@ -1,0 +1,83 @@
+[
+  [
+    "daily-papers",
+    "发现论文",
+    "Discover papers",
+    "以 RAG 证据可靠性为主题，联网前询问我。离线时只给检索式和筛选标准。",
+    "Find recent work on RAG evidence quality. Ask before searching online. Offline, suggest a query and criteria.",
+    "候选清单或检索计划",
+    "Candidates or search plan"
+  ],
+  [
+    "literature-routing",
+    "安排路线",
+    "Plan a route",
+    "比较 R1.L1 和 R1.L2，推荐先读哪条路线及原因。",
+    "Compare R1.L1 and R1.L2 and explain which route to start with.",
+    "阅读顺序与先修概念",
+    "Reading order and prerequisites"
+  ],
+  [
+    "translate-paper",
+    "对照翻译",
+    "Translate",
+    "为 demo_lesson1 第 2 节拟一份中文译文，保留单位并指出已有译文的差异。",
+    "Draft a Chinese translation of demo_lesson1 §2, preserving units. Compare it to the reading aid.",
+    "译文草案与术语表",
+    "Draft and terminology"
+  ],
+  [
+    "deep-read",
+    "恢复精读",
+    "Resume reading",
+    "查看 demo_lesson1 的停点，说明第 2 节为什么需要电流数据，留一道问题后停止。",
+    "Inspect the stop in demo_lesson1. Explain why §2 needs current and stop after one question.",
+    "章节解释与思考题",
+    "Explanation and question"
+  ],
+  [
+    "paper-note-audit",
+    "核查笔记",
+    "Audit notes",
+    "对照 demo_lesson1 英文材料和阅读笔记，区分原文与算例假设。",
+    "Check the demo_lesson1 note against the English text. Separate claims from exercise assumptions.",
+    "原文与推断对照",
+    "Source and inference"
+  ],
+  [
+    "paper-ingest",
+    "规划入库",
+    "Plan Wiki links",
+    "只拟定 RAG、Evidence 和 Verification 的链接方案，标出还缺的原文证据，教学数据不得作为论文证据。",
+    "Propose links among RAG, Evidence and Verification. Flag missing primary evidence. Exclude teaching data from research claims.",
+    "待确认的连接方案",
+    "Proposed links"
+  ],
+  [
+    "manuscript-authoring",
+    "审阅稿件",
+    "Review a draft",
+    "用 AgentLab 的 synthetic.csv 核对 agent-lab 第三稿，分别计算命中、命中后支持和总体支持比例，建议一条批注。",
+    "Check draft 3 of agent-lab against AgentLab synthetic.csv. Calculate retrieval, conditional support and overall support. Suggest a comment.",
+    "5/6、3/5、3/6 与批注建议",
+    "5/6, 3/5, 3/6 and a comment"
+  ],
+  [
+    "wiki-lint",
+    "检查知识库",
+    "Inspect the Wiki",
+    "检查索引、链接与证据标记，按优先级报告，未执行项单列。",
+    "Check the index, links and evidence labels. Rank issues and list skipped checks.",
+    "问题位置和依据",
+    "Locations and evidence"
+  ],
+  [
+    "wiki-maintenance",
+    "维护复盘",
+    "Review health",
+    "核查文献记录、索引和双端技能的一致性，只报告需要处理的问题及建议。",
+    "Check records, index freshness and skill parity. Report only issues and suggested actions.",
+    "维护报告与处理顺序",
+    "Prioritized maintenance report"
+  ]
+]

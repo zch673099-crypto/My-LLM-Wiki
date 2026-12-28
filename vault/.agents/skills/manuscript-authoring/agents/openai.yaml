@@ -1,0 +1,6 @@
+interface:
+  display_name: "Manuscript Authoring"
+  short_description: "论文对话存档、思想回顾与研究反馈，支持科学论证、数据制图、核验、修稿和汇报"
+  default_prompt: "Use $manuscript-authoring to review the current manuscript and its evidence without changing results or accessing external projects."
+policy:
+  allow_implicit_invocation: true

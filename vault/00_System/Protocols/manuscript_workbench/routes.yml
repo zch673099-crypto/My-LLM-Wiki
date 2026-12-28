@@ -1,0 +1,111 @@
+schema_version: 1
+priority:
+  - dialogue-archive
+  - dialogue-status
+  - dialogue-search
+  - review-round
+  - manuscript-review
+  - research-feedback
+  - view-research-project
+  - inspect-research
+  - profile-data
+  - accept-results
+  - final-review
+  - figure-table
+  - concept-sketch
+  - scientific-argument
+  - literature-search
+  - verify-citations
+  - review-response
+  - submission-check
+  - research-presentation
+  - polish-text
+  - revise-existing
+  - audit-current
+  - snapshot-version
+  - draft-section
+  - plan-manuscript
+  - init-workspace
+routes:
+  review-round:
+    examples: [查看最新一轮批注, 处理最新一轮批注, 讨论本轮批注, 整轮批注整改, 确认本轮整改方案, 查看整改情况]
+    references: [core_boundaries, review_round]
+  manuscript-review:
+    examples: [查看我的批注, 讨论稿件批注, 活动稿批注, 处理批注, 比较稿件版本, 根据批注修改论文]
+    references: [core_boundaries, author_review, revision_review]
+  dialogue-archive:
+    examples: [论文对话存档, 对话存档]
+    references: [core_boundaries, dialogue]
+    command_only: true
+  dialogue-status:
+    examples: [查看论文对话存档]
+    references: [core_boundaries, dialogue]
+    command_only: true
+  dialogue-search:
+    examples: [回顾论文思想演化]
+    references: [core_boundaries, dialogue]
+    command_only: true
+  research-feedback:
+    examples: [研究设计反馈]
+    references: [core_boundaries, research_feedback, scientific_argument, evidence_and_citations]
+    command_only: true
+  view-research-project:
+    examples: [查看固定提交摘要, 只读查看研究进展]
+    references: [core_boundaries, source_contract]
+  inspect-research:
+    examples: [查看项目代码, 读取运行产物, 核对工作树]
+    references: [core_boundaries, source_contract, research_inspection]
+  profile-data:
+    examples: [数据画像, 字段与缺失, 核对统计口径]
+    references: [core_boundaries, research_inspection, statistics_and_integrity]
+  accept-results:
+    examples: [批量确认结果, 撤销结果用途]
+    references: [core_boundaries, result_acceptance, claim_grounding]
+  final-review:
+    examples: [留到定稿, 定稿前提醒我, 查看待定稿事项, 定稿前复核, 全部实验结果已齐, 全部实验结果出来了, 全文定稿]
+    references: [core_boundaries, interaction_protocol]
+  figure-table:
+    examples: [科研绘图, 科研插图, 生成式绘图, 图件设计, 从数据制图, 图件审查, 汇总表, 资格矩阵, 画一张, 绘制图件, 规划图件, 论文的图件, 选图, 值得画, 怎么画, 组图, 图有没有误导, 这张图, 这组图, 图型选择, 绘图, 画一幅图, Matplotlib, matplotlib, 文献图件, 论文原图, 实测与模拟过程图, 降雨水位过程图, 科研制图]
+    references: [core_boundaries, figure_argument, research_inspection, figures_and_tables, figure_craft, statistics_and_integrity, result_acceptance, literature_discovery]
+  concept-sketch:
+    examples: [生图提示词, 机理示意图, 机制图, 概念图, 图形摘要]
+    references: [core_boundaries, figure_argument]
+  scientific-argument:
+    examples: [科学论证, 竞争解释, 论证地图, 模型更正确, 能否证明, 科学问题总结, 讨论稿件, 稿件讨论, 主图序列, 主图规划]
+    references: [core_boundaries, scientific_argument, evidence_and_citations]
+  literature-search:
+    examples: [写作检索, 检索文献, 查看检索记录, 检索未候补, 登记检索结果]
+    references: [core_boundaries, literature_discovery, evidence_and_citations]
+  verify-citations:
+    examples: [核验引用, 参考文献, 核查原文定位]
+    references: [core_boundaries, evidence_and_citations, claim_grounding]
+  review-response:
+    examples: [模拟审稿, 审稿回复, 返修]
+    references: [core_boundaries, publication_and_response, evidence_and_citations, revision_review]
+  submission-check:
+    examples: [投稿前检查, 投稿材料]
+    references: [core_boundaries, publication_and_response, result_acceptance, evidence_and_citations]
+  research-presentation:
+    examples: [学术汇报, 论文转PPT]
+    references: [core_boundaries, research_presentation, figures_and_tables, result_acceptance]
+  polish-text:
+    examples: [语言润色, 英文润色, 同刊微调, 参考同刊论文, 参考相同期刊, 衔接微调, 行文微调]
+    references: [core_boundaries, revision_review, evidence_and_citations]
+  revise-existing:
+    examples: [修改论文句子, 局部修订]
+    references: [core_boundaries, claim_grounding, revision_review, evidence_and_citations]
+  audit-current:
+    examples: [稿件审查, 只读试审]
+    references: [core_boundaries, claim_grounding, revision_review, evidence_and_citations]
+  snapshot-version:
+    examples: [保存写作版本]
+    references: [core_boundaries, versioning, result_acceptance]
+  draft-section:
+    examples: [起草章节]
+    references: [core_boundaries, claim_grounding, interaction_protocol, section_guides, evidence_and_citations]
+  plan-manuscript:
+    examples: [写作大纲, 规划稿件]
+    references: [core_boundaries, scientific_argument, claim_grounding, interaction_protocol]
+  init-workspace:
+    examples: [新建稿件]
+    references: [core_boundaries, source_contract]

@@ -1,0 +1,2 @@
+# Python 3.10; registry, reading, workflows and manuscript tools
+PyYAML==6.0.2

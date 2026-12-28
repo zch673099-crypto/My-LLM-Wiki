@@ -1,0 +1,37 @@
+{
+  "name": "my-llm-wiki-literature-tracker",
+  "version": "0.5.1",
+  "description": "Offline reading and research workspace for My_LLM_Wiki.",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs --watch",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node esbuild.config.mjs production",
+    "check:offline": "node scripts/check-offline.mjs",
+    "check": "npm run lint && npm run typecheck && npm run check:offline && npm run build",
+    "test": "node tests/contract.mjs && node tests/review.mjs && node tests/collab.mjs && node tests/word.mjs",
+    "test:ui": "node tests/preview.mjs"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "literature",
+    "tracker"
+  ],
+  "author": "Local",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "js-yaml": "^4.3.0",
+    "eslint": "^9.0.0",
+    "obsidian": "^1.7.0",
+    "typescript": "^5.7.0",
+    "typescript-eslint": "^8.0.0"
+  }
+}

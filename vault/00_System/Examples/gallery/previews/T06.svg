@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="518.740pt" height="218.000pt" viewBox="0 0 518.740 218.000" font-family="Helvetica"><rect width="100%" height="100%" fill="#ffffff"/>
+<g id="panel-a" data-width="518.740157480315" data-height="218.0" transform="translate(0.0 0.0)">
+<g class="data">
+<text x="6" y="37.0" text-anchor="start" font-weight="normal" font-size="9" fill="#172d40">Control</text>
+<text x="6" y="47.0" text-anchor="start" font-weight="normal" font-size="9" fill="#172d40">n=40</text>
+<rect x="142.81984251968507" y="29.0" width="134.91956692913385" height="16" fill="#285775" stroke="#172d40" stroke-width="0.45"/>
+<text x="210.279625984252" y="40.0" text-anchor="middle" font-weight="normal" font-size="9" fill="#ffffff">37.5%</text>
+<rect x="277.73940944881895" y="29.0" width="89.94637795275591" height="16" fill="#d77a37" stroke="#172d40" stroke-width="0.45"/>
+<text x="322.7125984251969" y="40.0" text-anchor="middle" font-weight="normal" font-size="9" fill="#172d40">25.0%</text>
+<rect x="367.6857874015749" y="29.0" width="89.94637795275591" height="16" fill="#669d92" stroke="#172d40" stroke-width="0.45"/>
+<text x="412.65897637795285" y="40.0" text-anchor="middle" font-weight="normal" font-size="9" fill="#172d40">25.0%</text>
+<rect x="457.6321653543308" y="29.0" width="44.973188976377955" height="16" fill="#c4b4d6" stroke="#172d40" stroke-width="0.45"/>
+<text x="480.1187598425198" y="40.0" text-anchor="middle" font-weight="normal" font-size="9" fill="#172d40">12.5%</text>
+<text x="6" y="108.5" text-anchor="start" font-weight="normal" font-size="9" fill="#172d40">Test</text>
+<text x="6" y="118.5" text-anchor="start" font-weight="normal" font-size="9" fill="#172d40">n=50</text>
+<rect x="142.81984251968507" y="100.5" width="107.93565354330708" height="16" fill="#285775" stroke="#172d40" stroke-width="0.45"/>
+<text x="196.7876692913386" y="111.5" text-anchor="middle" font-weight="normal" font-size="9" fill="#ffffff">30.0%</text>
+<rect x="250.75549606299217" y="100.5" width="143.91420472440947" height="16" fill="#d77a37" stroke="#172d40" stroke-width="0.45"/>
+<text x="322.7125984251969" y="111.5" text-anchor="middle" font-weight="normal" font-size="9" fill="#172d40">40.0%</text>
+<rect x="394.66970078740167" y="100.5" width="35.97855118110237" height="16" fill="#669d92" stroke="#172d40" stroke-width="0.45"/>
+<text x="412.65897637795285" y="111.5" text-anchor="middle" font-weight="normal" font-size="9" fill="#172d40">10.0%</text>
+<rect x="430.64825196850404" y="100.5" width="71.95710236220474" height="16" fill="#c4b4d6" stroke="#172d40" stroke-width="0.45"/>
+<text x="466.6268031496064" y="111.5" text-anchor="middle" font-weight="normal" font-size="9" fill="#172d40">20.0%</text>
+<rect x="6.0" y="177.0" width="8" height="8" fill="#285775" stroke="#172d40" stroke-width="0.45"/>
+<text x="18.0" y="185.0" text-anchor="start" font-weight="normal" font-size="9" fill="#172d40">Pass</text>
+<rect x="132.68503937007875" y="177.0" width="8" height="8" fill="#d77a37" stroke="#172d40" stroke-width="0.45"/>
+<text x="144.68503937007875" y="185.0" text-anchor="start" font-weight="normal" font-size="9" fill="#172d40">Reject</text>
+<rect x="259.3700787401575" y="177.0" width="8" height="8" fill="#669d92" stroke="#172d40" stroke-width="0.45"/>
+<text x="271.3700787401575" y="185.0" text-anchor="start" font-weight="normal" font-size="9" fill="#172d40">Unknown</text>
+<rect x="386.05511811023626" y="177.0" width="8" height="8" fill="#c4b4d6" stroke="#172d40" stroke-width="0.45"/>
+<text x="398.05511811023626" y="185.0" text-anchor="start" font-weight="normal" font-size="9" fill="#172d40">Failed</text>
+</g>
+<g class="annotations">
+<text x="8" y="14" text-anchor="start" font-weight="bold" font-size="9" fill="#172d40">a   Demo / All decisions</text>
+<text x="8" y="211.0" text-anchor="start" font-weight="normal" font-size="9" fill="#64748b">0 to 100%</text>
+</g>
+</g>
+
+</svg>

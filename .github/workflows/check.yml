@@ -1,0 +1,31 @@
+name: Public package check
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    env:
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - run: npm ci --ignore-scripts --prefix plugins
+      - run: npm run build --prefix plugins
+      - run: npm run lint --prefix plugins
+      - run: npm test --prefix plugins
+      - run: node scripts/check-offline.mjs --built
+        working-directory: plugins
+      - run: python -m pip install -r vault/00_System/Environment/requirements-testing.txt
+      - run: python -m pytest vault/tests -q
+      - run: python tools/build.py
+      - run: python tools/smoke.py
+      - run: python tools/release.py

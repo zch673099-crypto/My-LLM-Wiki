@@ -1,0 +1,9 @@
+{
+  "id": "my-llm-wiki-literature-tracker",
+  "name": "My LLM Wiki Literature Tracker",
+  "version": "0.5.1",
+  "minAppVersion": "1.5.0",
+  "description": "Offline reading and research workspace for My_LLM_Wiki.",
+  "author": "Local",
+  "isDesktopOnly": true
+}

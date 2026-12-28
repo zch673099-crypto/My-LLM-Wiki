@@ -1,0 +1,8 @@
+# Separate optional backend. Do not combine with requirements-documents.
+-r requirements-core.txt
+marker-pdf==1.10.2
+surya-ocr==0.17.1
+Pillow>=10.2,<11
+pypdfium2==4.30.0
+httpx>=0.28.1,<1
+websockets>=13,<17
